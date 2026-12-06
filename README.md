@@ -1,26 +1,8 @@
-# FLARE Browser
+# FLARE Browser v5 — Admin/Monitoring demo
 
-**A lightweight, remote-friendly browsing interface concept.** This repository is a community preview, not a full browser engine or an official Samsung product.
+This is a **front-end prototype**. The demo admin credentials shown in the UI (`admin / flare-demo-123`) are intentionally public and are NOT secure authentication. Data is stored only in this browser's localStorage/sessionStorage, so no admin receives users' searches and blocking only applies within this local preview.
 
-## Features
-- Search box and URL normalization (Google search for plain text)
-- Quick links
-- Local recent-link list (stored in browser localStorage)
-- Responsive dark/green interface
+For real centralized authentication, reporting, account bans and domain policy, deploy a backend (e.g. Firebase Auth + Firestore or Supabase), enforce access server-side, use HTTPS, and disclose exactly what telemetry is collected. Never store passwords in localStorage or collect them in client-side admin forms.
 
-## Run locally
-Open `index.html` in a modern browser. No build step is required.
-
-## Publish a demo with GitHub Pages (Android)
-1. Create a GitHub account and a repository named `FLARE-Browser`.
-2. In the repository, choose **Add file → Upload files** and upload `index.html`, `flare.css`, and `flare.js` (or upload the complete extracted folder contents).
-3. Commit the upload.
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-6. Wait for the published Pages URL to appear on that screen.
-
-## Samsung Tizen note
-This is a web demo. GitHub Pages does not create a Samsung Tizen installable package. Tizen packaging, signing, device compatibility testing, and supported browser-engine integration require separate development tools and testing. A normal HTML app cannot provide a full independent Chromium engine, and many websites block being embedded.
-
-## License
-MIT — see `LICENSE`.
+GitHub Pages can host only the static preview; it cannot run a private server backend.
+\nLocal demo admin sign-in is configured as requested. Important: credentials are embedded in client-side JavaScript, so this is not secure authentication and anyone who downloads the source can discover them. Do not deploy this as a real admin panel; use Firebase Authentication and server-enforced rules for production.\n

@@ -1,19 +1,9 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#07110d"><meta name="description" content="FLARE Browser — a lightweight TV-friendly web browsing interface prototype.">
-<title>FLARE Browser</title><link rel="stylesheet" href="flare.css">
-</head>
-<body>
-<header class="top"><div class="brand"><span class="orb">F</span><div><strong>FLARE</strong><small> BROWSER</small></div></div><span class="tag">COMMUNITY PREVIEW</span></header>
-<main>
-<section class="hero"><p class="eyebrow">YOUR WEB. YOUR SCREEN.</p><h1>Explore beyond<br><em>the ordinary.</em></h1><p class="sub">A clean, remote-friendly browsing concept for big screens.</p>
-<form id="searchForm"><input id="address" autocomplete="url" placeholder="Search the web or enter a URL" aria-label="Search or URL"><button type="submit">GO ↗</button></form>
-<div class="quick"><button data-url="https://www.google.com">Google</button><button data-url="https://www.wikipedia.org">Wikipedia</button><button data-url="https://www.youtube.com">YouTube</button><button data-url="https://www.archive.org">Internet Archive</button></div>
-</section>
-<section class="panel"><div class="panelhead"><h2>Recently opened</h2><button id="clearHistory" class="textbtn">Clear</button></div><div id="history" class="history"><p class="muted">Your recent links will appear here.</p></div></section>
-<section class="panel"><div class="panelhead"><h2>About this preview</h2></div><p class="muted">FLARE is an experimental web interface. Some websites block embedded viewing. This preview does not include its own Chromium engine and is not an official Samsung browser.</p></section>
-</main><footer>FLARE Browser · Community Preview · Open project</footer>
-<script src="flare.js"></script>
-</body></html>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FLARE Browser v5</title><link rel="stylesheet" href="style.css"></head><body>
+<div id="intro" class="intro"><div class="logo">F✦</div><small>FLARE STUDIO</small><h1>FLARE <em>BROWSER</em></h1><p>تصفح بخصوصية وتحكم أوضح</p><button id="start" class="primary">ابدأ</button></div>
+<header><a class="brand" href="#" id="home">✦ FLARE <small>BROWSER</small></a><div class="head-actions"><button id="lang">EN</button><button id="loginOpen">دخول الإدارة</button></div></header>
+<main><nav class="toolbar"><button id="back">← رجوع</button><button id="reload">⟳ تحديث</button><button id="newtab">＋ بحث جديد</button><button id="favToggle">☆ المفضلة</button><button id="adminOpen">لوحة الإدارة</button></nav>
+<section class="hero"><small class="eyebrow">YOUR WEB, YOUR CONTROL</small><h2>اكتشف <em>الويب</em></h2><p>ابحث أو أدخل عنوان موقع.</p><form id="search"><input id="query" placeholder="اكتب بحثك أو رابط الموقع..." aria-label="بحث"><button class="primary">بحث ↗</button></form><div id="quick" class="quick"><button data-site="https://www.google.com">Google</button><button data-site="https://www.youtube.com">YouTube</button><button data-site="https://www.wikipedia.org">Wikipedia</button></div><p class="note">تفتح المواقع في نافذة جديدة؛ بعض المواقع قد تمنع فتحها.</p></section>
+<section class="panel"><h3>المفضلة</h3><div id="favorites">لا توجد مفضلات بعد.</div></section><section class="panel"><h3>آخر عمليات محلية</h3><div id="localHistory">لا يوجد سجل بعد.</div><button id="clearLocal" class="ghost">مسح السجل المحلي</button></section>
+<section id="adminPanel" class="panel hidden"><div class="panelhead"><h3>لوحة الإدارة</h3><button id="logout" class="ghost">خروج</button></div><p class="note">هذه لوحة عرض تجريبية محلية. الحسابات، الحظر، والسجلات هنا محفوظة في هذا المتصفح فقط وليست إدارة مركزية.</p><div class="stats"><div><b id="countSearch">0</b><span>عمليات بحث محلية</span></div><div><b id="countBlocked">0</b><span>مواقع محظورة محلياً</span></div></div><h4>حظر موقع</h4><form id="blockForm"><input id="blockInput" placeholder="example.com"><button class="primary">حظر</button></form><ul id="blockedList"></ul><h4>سجل البحث المحلي (على هذا الجهاز فقط)</h4><ul id="adminLogs"></ul></section>
+<section id="loginPanel" class="panel hidden"><h3>تسجيل دخول الإدارة</h3><p class="note">نموذج محلي للتجربة فقط، لا تستخدم كلمة مرور حقيقية.</p><form id="loginForm"><input id="user" placeholder="البريد الإلكتروني" autocomplete="username" type="email"><input id="pass" placeholder="كلمة المرور التجريبية" type="password" autocomplete="current-password"><button class="primary">دخول</button></form><p id="loginMsg" class="note">تسجيل دخول محلي تجريبي</p></section>
+<footer>FLARE v5 · Preview</footer></main><script src="app.js"></script></body></html>
